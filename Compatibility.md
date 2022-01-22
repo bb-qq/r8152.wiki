@@ -58,7 +58,28 @@ If you find the same configuration in this table and want further information, c
 | DS418j (rtd1296) | [UGREEN USB C to 2.5G Ethernet Adapter](https://amzn.to/3fzXmfE) | [Untable](https://github.com/bb-qq/r8152/issues/59) | |
 | DS3617xs (broadwell) | [CableCreation 2.5G Ethernet to USB Adapter](https://amzn.to/39yfZyj) | [Work](https://github.com/bb-qq/r8152/issues/60) | |
 | DS415+ (avaton) | [CableCreation 2.5G Ethernet to USB Adapter](https://amzn.to/39yfZyj) | [Work](https://github.com/bb-qq/r8152/issues/62) | |
-| DS1515+ (avaton) | [UGREEN USB C to 2.5G Ethernet Adapter](https://amzn.to/3fzXmfE) | [Slow](https://github.com/bb-qq/r8152/issues/71) | |
+| DS1515+ (avaton) | [UGREEN USB C to 2.5G Ethernet Adapter](https://amzn.to/3fzXmfE) | [Unstable](https://github.com/bb-qq/r8152/issues/71) | |
+| DS216j (armada38x) | [UGREEN USB C to 2.5G Ethernet Adapter](https://amzn.to/3fzXmfE) | [Work](https://github.com/bb-qq/r8152/issues/72) | Port: USB3.0 at back |
+| DS920+ (geminilake) | [Plugable USBC-E2500](https://amzn.to/3rIVuZw) | [Work](https://github.com/bb-qq/r8152/issues/73) | |
+| DS716 II (braswell) | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     | [Work](https://github.com/bb-qq/r8152/issues/82) | |
+| DS420+ (geminilake) | [Plugable USBC-E2500](https://amzn.to/3rIVuZw) | [Unstable](https://github.com/bb-qq/r8152/issues/84) | |
+| DS920+ (geminilake) | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     | [Work](https://github.com/bb-qq/r8152/issues/85) | |
+| DS412+ (cedarview)  | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     | [Work](https://github.com/bb-qq/r8152/issues/86) | |
+| RS820+ (denverton)  | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     | [Work](https://github.com/bb-qq/r8152/issues/90) | right port (rear) |
+| DS416Play (cedarview) | [Sabrent NT-S25G](https://amzn.to/3KxKSVY)    | [Work](https://github.com/bb-qq/r8152/issues/102) | |
+| DS620slim | [EDUP 2.5Gbps USB to Ethernet Adapter](https://amzn.to/3Al8ZCR) | [Work](https://github.com/bb-qq/r8152/issues/105) | |
+| DS1512+ | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     | [Slow](https://github.com/bb-qq/r8152/issues/107) | |
+| DS216+ | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     |  [Unstable](https://github.com/bb-qq/r8152/issues/112) | |
+| DS916+ (braswell) | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     | [Stable](https://github.com/bb-qq/r8152/issues/114#issuecomment-828359849) | Only stable when use r8152-braswell-2.12.0-3.spk |
+| DS218+ | [DriverGenius CUG025](https://amzn.to/3nO0xqK) | [Work](https://github.com/bb-qq/r8152/issues/115) | |
+| DS918+ (apollolake) | [Cable Matters USB to 2.5G Ethernet Adapter](https://amzn.to/3FPKFtF) | [Work](https://github.com/bb-qq/r8152/issues/119) | |
+| DS920+ (geminilake) | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     | [Work](https://github.com/bb-qq/r8152/issues/149) | |
+| DS218+ | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     | [Work](https://github.com/bb-qq/r8152/issues/149) | |
+| DS920+ (geminilake) | [TRENDnet TUC-ET2G](https://amzn.to/2ZPmzKD)    | [Work](https://github.com/bb-qq/r8152/issues/149) | only running with USB 480MBit/s |
+| DS218+ | [TRENDnet TUC-ET2G](https://amzn.to/2ZPmzKD)      | [Work](https://github.com/bb-qq/r8152/issues/149) | only running with USB 480MBit/s |
+| DS1618+ (denverton) | [UGREEN USB C to 2.5G Ethernet Adapter](https://amzn.to/3fzXmfE) | [Work](https://github.com/bb-qq/r8152/issues/150) | |
+| DS412+ (cedarview) | [Plugable USBC-E2500](https://amzn.to/3rIVuZw) | [Work](https://github.com/bb-qq/r8152/issues/153) | |
+| DS918+ (apollolake) | [LLANO Wired 2500Mbps USB C 2.5G External Network Card](https://www.aliexpress.com/item/1005002532990873.html) | [Work](https://github.com/bb-qq/r8152/issues/155) | |
 
 
-| DS | []() | [Stable]() | |
+| DS | []() | [Work]() | |
