@@ -1,1 +1,1 @@
-Welcome to the r8152 wiki!
+Please visit [Compatibility](https://github.com/bb-qq/r8152/wiki/Compatibility).
