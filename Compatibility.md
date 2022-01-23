@@ -1,5 +1,3 @@
-WIP
-
 This page is a list of reports from users. Reports are accepted [this thread](https://github.com/bb-qq/r8152/issues/135). I would appreciate it if you join here!
 
 If you visited here from some forums, please share URLs of them. I will gather reports from there and add them to this page.
