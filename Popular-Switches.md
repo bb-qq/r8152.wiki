@@ -1,4 +1,6 @@
-This page is a compilation of information on Ethernet switches extracted from operating environment information reported by driver users in order for me to consider purchasing an Ethernet switch. It may be useful to you as well :)
+This page is a compilation of information about Ethernet switches extracted from reports by users in order to consider purchasing for myself. It may be useful to you as well :)
+
+Note: When you are going to try my drivers, I strongly recommend starting from a direct connection(cross-link with PC) setup before buying expensive switches.
 
 * Users
   * "*": Using [RealTek drivers](https://github.com/bb-qq/r8152)  = almost 2.5GBbE environment
