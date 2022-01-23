@@ -91,7 +91,7 @@ If you visited here from some forums, please share URLs of them. I will gather r
 | DS214+ (armadaxp)      | ? | [Slow](https://github.com/bb-qq/r8152/issues/162) | |
 | DS214play (evansport)  | [UGREEN USB C to 2.5G Ethernet Adapter](https://amzn.to/3fzXmfE) | [Slow](https://github.com/bb-qq/r8152/issues/56) | |
 | DS1812+ (cedarview)    | [Sabrent NT-S25G](https://amzn.to/3KxKSVY) and more  | [Slow](https://github.com/bb-qq/r8152/issues/53) | 5 adapters are tested, but all of them are not working properly |
-| DS1812+ (cedarview)    | [Sabrent NT-S25G](https://amzn.to/3KxKSVY) and more  | [Slow](https://github.com/bb-qq/r8152/issues/165) | |
+| DS1812+ (cedarview)    | [Sabrent NT-S25G](https://amzn.to/3KxKSVY)           | [Slow](https://github.com/bb-qq/r8152/issues/165) | |
 | DS1512+ (cedarview)    | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)          | [Slow](https://github.com/bb-qq/r8152/issues/107) | |
 | DS412+ (cedarview)     | [ASUSTOR AS-U2.5G](https://amzn.to/2ZRx1pi)          | [Slow](https://github.com/bb-qq/r8152/issues/7#issuecomment-894136471) | Worked only in the top rear USB3.0 port |
 | DS412+ (cedarview)     | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)          | [Work](https://github.com/bb-qq/r8152/issues/86) | |
