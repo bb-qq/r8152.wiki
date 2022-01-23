@@ -94,6 +94,7 @@ If you visited here from some external forums, please share URLs of them. I will
 | DS418 (rtd1296)        | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     |  [Slow](https://github.com/bb-qq/r8152/issues/48) | |
 | DS418j (rtd1296)       | [UGREEN USB C to 2.5G Ethernet Adapter](https://amzn.to/3fzXmfE) | [Untable](https://github.com/bb-qq/r8152/issues/59) | |
 | DS416 (alpine4k)       | ? | [Work](https://github.com/bb-qq/r8152/issues/126#issuecomment-887207217) | |
+| DS416 (alpine4k)       | [Cable Matters USB to 2.5G Ethernet Adapter](https://amzn.to/3FPKFtF) | [Work](https://github.com/bb-qq/r8152/issues/189) | |
 | DS416slim (armada38x)  | ? | [Not Work](https://github.com/bb-qq/r8152/issues/175) | "Cannot allocate memory" error occured since this model has only 512MB RAM |
 | DS216j (armada38x)     | [UGREEN USB C to 2.5G Ethernet Adapter](https://amzn.to/3fzXmfE) | [Work](https://github.com/bb-qq/r8152/issues/72) | Port: USB3.0 at back |
 | DS715 (alpine)         | ? | [Work](https://github.com/bb-qq/r8152/issues/162) | |
