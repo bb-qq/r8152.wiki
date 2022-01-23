@@ -53,6 +53,7 @@ If you find the same configuration in this table and want further information, c
 | DS916+ (braswell)     | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     | [Unstable](https://github.com/bb-qq/r8152/issues/47) | |
 | DS418 (rtd1296) | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     |  [Slow](https://github.com/bb-qq/r8152/issues/48) | |
 | DS1812+ (cedarview) | [Sabrent NT-S25G](https://amzn.to/3KxKSVY) and more | [Slow](https://github.com/bb-qq/r8152/issues/53) | 5 adapters are tested, but all of them are not working properly |
+| DS1812+ (cedarview) | [Sabrent NT-S25G](https://amzn.to/3KxKSVY) and more | [Slow](https://github.com/bb-qq/r8152/issues/165) | |
 | DS214play (evansport) | [UGREEN USB C to 2.5G Ethernet Adapter](https://amzn.to/3fzXmfE) | [Slow](https://github.com/bb-qq/r8152/issues/56) | |
 | DS1520+ (geminilake) | [CableCreation 2.5G Ethernet to USB Adapter](https://amzn.to/39yfZyj) | [Stable](https://github.com/bb-qq/r8152/issues/57) | |
 | DS418j (rtd1296) | [UGREEN USB C to 2.5G Ethernet Adapter](https://amzn.to/3fzXmfE) | [Untable](https://github.com/bb-qq/r8152/issues/59) | |
@@ -80,6 +81,16 @@ If you find the same configuration in this table and want further information, c
 | DS1618+ (denverton) | [UGREEN USB C to 2.5G Ethernet Adapter](https://amzn.to/3fzXmfE) | [Work](https://github.com/bb-qq/r8152/issues/150) | |
 | DS412+ (cedarview) | [Plugable USBC-E2500](https://amzn.to/3rIVuZw) | [Work](https://github.com/bb-qq/r8152/issues/153) | |
 | DS918+ (apollolake) | [LLANO Wired 2500Mbps USB C 2.5G External Network Card](https://www.aliexpress.com/item/1005002532990873.html) | [Work](https://github.com/bb-qq/r8152/issues/155) | |
-
+| DS920+ (geminilake) | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     | [Unstable](https://github.com/bb-qq/r8152/issues/160) |  |
+| DVA3219 (denverton) | Noname USB 3.0 Ethernet Adapter [Work](https://github.com/bb-qq/r8152/issues/161) | |
+| DS214+ (armadaxp)| ? | [Slow](https://github.com/bb-qq/r8152/issues/162) | |
+| DS715+ | ? | [Work](https://github.com/bb-qq/r8152/issues/162) | |
+| DS718+ | ? | [Work](https://github.com/bb-qq/r8152/issues/162) | |
+| DS1828+ | [UGREEN USB C to 2.5G Ethernet Adapter](https://amzn.to/3fzXmfE) | [Work](https://github.com/bb-qq/r8152/issues/164) |  |
+| DS918+ | [UGREEN USB C to 2.5G Ethernet Adapter](https://amzn.to/3fzXmfE) | [Work](https://github.com/bb-qq/r8152/issues/164) |  |
+| DS1520+ (geminilake) | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     | [Work](https://github.com/bb-qq/r8152/issues/149) | Enabling Jumbo Frames (MTU 9000 bytes) MAY cause the driver to hang after heavy network usage/transfers. |
+| DS416slim (armada38x) | ? | [Not Work](https://github.com/bb-qq/r8152/issues/175) | "Cannot allocate memory" error occured since this model has only 512MB RAM |
+| DS916+ | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     | [Work](https://github.com/bb-qq/r8152/issues/180) | Auto-negotiation issue with [TP-Link TL-SG108-M2](https://amzn.to/3AqLhVu) switch. |
+| DS220j | ? | [Unstable](https://github.com/bb-qq/r8152/issues/183) | |
 
 | DS | []() | [Work]() | |
