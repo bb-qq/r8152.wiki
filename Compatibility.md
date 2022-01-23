@@ -21,7 +21,7 @@ If you visited here from some forums, please share URLs of them. I will gather r
 
 * Older models or models that come with less memory seem to have stability/performance issues on the USB Host controller or kernel driver.
   * However, since hardware seems to have individual differences, it is difficult to say whether it will work on your hardware or not.
-* If you find the same configuration in this table and want further information, click the "Status" and ask the author of its report.
+* If you find the same configuration as yours in this table and want further information, click the "Status" and ask the author of its report.
 
 | DS model               | product                                         | Status report             | Note |
 |:-----------------------|:------------------------------------------------|:--------------------------|:------------------------|
