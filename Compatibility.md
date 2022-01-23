@@ -4,7 +4,12 @@ You may also be interested in [Popular Switches](https://github.com/bb-qq/r8152/
 
 # Contributions
 
-Reports are accepted in [this thread](https://github.com/bb-qq/r8152/issues/135). Of course, creating an individual issue to explain details is welcome. I would appreciate it if you join here!
+* Reports are accepted in [this thread](https://github.com/bb-qq/r8152/issues/135). 
+* Of course, creating an individual issue to explain details is welcome. 
+* Don't mind if there is already a report for the same environment. 
+  * For other users, multiple reports are useful to determine stability and popularity.
+
+***I would appreciate it if you join here!***
 
 If you visited here from some external forums, please share URLs of them. I will gather reports from there and add them to this page.
 
@@ -31,8 +36,8 @@ If you visited here from some external forums, please share URLs of them. I will
 
 | DS model               | product                                         | Status report             | Note |
 |:-----------------------|:------------------------------------------------|:--------------------------|:------------------------|
-| DS918+ (applolake)     | [Plannex USB-LAN2500R](https://amzn.to/2ZISyAb) | Stable                    | Author's environment |
-| DS918+ (applolake)     | [CableCreation 2.5G Ethernet to USB Adapter](https://amzn.to/39yfZyj) | [Stable](https://github.com/bb-qq/r8152/issues/135#issuecomment-912132444) |  |
+| DS918+ (apollolake)    | [Plannex USB-LAN2500R](https://amzn.to/2ZISyAb) | Stable                    | Author's environment |
+| DS918+ (apollolake)    | [CableCreation 2.5G Ethernet to USB Adapter](https://amzn.to/39yfZyj) | [Stable](https://github.com/bb-qq/r8152/issues/135#issuecomment-912132444) |  |
 | DS918+ (apollolake)    | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)    | [Work](https://github.com/bb-qq/r8152/issues/32#issue-650843465) | 2 adapters  |
 | DS918+ (apollolake)    | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)    | [Work](https://github.com/bb-qq/r8152/issues/39) |  |
 | DS918+ (apollolake)    | [Cable Matters USB to 2.5G Ethernet Adapter](https://amzn.to/3FPKFtF) | [Work](https://github.com/bb-qq/r8152/issues/119) | |
@@ -41,9 +46,9 @@ If you visited here from some external forums, please share URLs of them. I will
 | DS1019+ (apollolake)   | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     | [Stable](https://github.com/bb-qq/r8152/issues/135#issuecomment-890492582) | |
 | DS1019+ (apollolake)   | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     | [Work](https://github.com/bb-qq/r8152/issues/41) | |
 | DS718+ (apollolake)    | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)    | [Work](https://github.com/bb-qq/r8152/issues/33) | |
-| DS718+ (applolake)     | [UGREEN USB C to 2.5G Ethernet Adapter](https://amzn.to/3fzXmfE) | [Stable](https://github.com/bb-qq/r8152/issues/135#issuecomment-895321625) | |
-| DS718+ (applolake)     | ? | [Work](https://github.com/bb-qq/r8152/issues/162) | |
-| DS620slim (applolake)  | [EDUP 2.5Gbps USB to Ethernet Adapter](https://amzn.to/3Al8ZCR) | [Work](https://github.com/bb-qq/r8152/issues/105) | |
+| DS718+ (apollolake)     | [UGREEN USB C to 2.5G Ethernet Adapter](https://amzn.to/3fzXmfE) | [Stable](https://github.com/bb-qq/r8152/issues/135#issuecomment-895321625) | |
+| DS718+ (apollolake)     | ? | [Work](https://github.com/bb-qq/r8152/issues/162) | |
+| DS620slim (apollolake)  | [EDUP 2.5Gbps USB to Ethernet Adapter](https://amzn.to/3Al8ZCR) | [Work](https://github.com/bb-qq/r8152/issues/105) | |
 | DS418play (apollolake) | [TP-Link TL-UE300 (1Gbps)](https://amzn.to/3KsgH2F) | [Work](https://github.com/bb-qq/r8152/issues/135#issuecomment-1006214778) | |
 | DS418play (apollolake) | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     | [Work](https://github.com/bb-qq/r8152/issues/44#issue-684185640) | |
 | DS218+ (apollolake)    | [TP-LINK TL-UG310](https://www.tp-link.com.cn/product_992.html) | [Work](https://github.com/bb-qq/r8152/issues/23#issue-619608770) | |
