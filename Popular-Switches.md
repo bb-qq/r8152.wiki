@@ -4,7 +4,7 @@ This page is a compilation of information on Ethernet switches extracted from op
   * "*": Using [RealTek drivers](https://github.com/bb-qq/r8152)  = almost 2.5GBbE environment
   * "%": Using [Aquantia drivers](https://github.com/bb-qq/aqc111) = almost 5GbE or 10GbE environment
 
-| Product                                     | Ports<br/>(RJ45 only or RJ45/SFP exclusive)| Ports<br/>(SFP only)| Note | Users |
+| Product                                     | Ports<br/>(RJ45 only, or RJ45/SFP exclusive)| Ports<br/>(SFP only)| Note | Users |
 |---------------------------------------------|-------------------------------|---------------------|------|-------|
 | [QNAP QSW-2104-2T](https://amzn.to/3rEvtuE) | 2x 10GbE RJ45,<br/>4x 2.5GbE  |                     | Looks good for 5GbE users, but no stock | |
 | [QNAP QSW-1105-5T](https://amzn.to/3An6K1Q) | 5x 2.5GbE                     |                     | Broadcom BCM53161 Chipset | [*](https://github.com/bb-qq/r8152/issues/30#issuecomment-856534231) [*](https://github.com/bb-qq/r8152/issues/38) [*](https://github.com/bb-qq/r8152/issues/103) [*](https://github.com/bb-qq/r8152/issues/106) [*](https://github.com/bb-qq/r8152/issues/138) [*](https://github.com/bb-qq/r8152/issues/112) [*](https://github.com/bb-qq/r8152/issues/142) |
