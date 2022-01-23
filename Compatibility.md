@@ -55,6 +55,7 @@ If you visited here from some forums, please share URLs of them. I will gather r
 | DS920+ (geminilake)    | [Plugable USBC-E2500](https://amzn.to/3rIVuZw)  | [Work](https://github.com/bb-qq/r8152/issues/73) | |
 | DS920+ (geminilake)    | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     | [Unstable](https://github.com/bb-qq/r8152/issues/160) |  |
 | DS720+ (geminilake)    | [Alxum 2.5 Gigabit Ethernet Adapter](https://amzn.to/33XPdRA) | [Work](https://github.com/bb-qq/r8152/issues/135#issuecomment-1007333095) | |
+| DS720+ (geminilake)    | ? | [Work](https://github.com/bb-qq/r8152/pull/83) | |
 | DS420+ (geminilake)    | [Plugable USBC-E2500](https://amzn.to/3rIVuZw)  | [Unstable](https://github.com/bb-qq/r8152/issues/84) | |
 | DS220+ (geminilake)    | [Ankmax UC312G2](https://amzn.to/3AlKvcD)       | [Unstable](https://github.com/bb-qq/r8152/issues/135#issuecomment-909378305) | |
 | RS820+ (denverton)     | [CLUB 3D CAC-1420](https://amzn.to/2ZPmzKD)     | [Work](https://github.com/bb-qq/r8152/issues/90) | right port (rear) |
