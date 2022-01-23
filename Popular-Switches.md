@@ -2,22 +2,22 @@ This page is a compilation of information on Ethernet switches extracted from op
 
 * Users
   * "*": Using [RealTek drivers](https://github.com/bb-qq/r8152)  = almost 2.5GBbE environment
-  * "%": Using [Aquantia drivers](https://github.com/bb-qq/aqc111) = almost 5GbE or above environment
+  * "%": Using [Aquantia drivers](https://github.com/bb-qq/aqc111) = almost 5GbE or 10GbE environment
 
-| Product                                     | Ports                                       | Note | Users |
-|---------------------------------------------|---------------------------------------------|------|-------|
-| [QNAP QSW-2104-2T](https://amzn.to/3rEvtuE) | 2x 10GbE RJ45, 4x 2.5GbE                    | Looks good for 5GbE users, but no stock | |
-| [QNAP QSW-1105-5T](https://amzn.to/3An6K1Q) | 5x 2.5GbE                                   | Broadcom BCM53161 Chipset | [*](https://github.com/bb-qq/r8152/issues/30#issuecomment-856534231) [*](https://github.com/bb-qq/r8152/issues/38) [*](https://github.com/bb-qq/r8152/issues/103) [*](https://github.com/bb-qq/r8152/issues/106) [*](https://github.com/bb-qq/r8152/issues/138) [*](https://github.com/bb-qq/r8152/issues/112) [*](https://github.com/bb-qq/r8152/issues/142) |
-| [QNAP QSW-M408-2C](https://amzn.to/3tRBEy8) | 2x 10GbE SFP+/RJ45, 2x 10GbE SFP+, 8x 1GbE  | | [*](https://github.com/bb-qq/r8152/issues/119) |
-| [QNAP QSW-M408-4C](https://amzn.to/3GZ2DeL) | 4x 10GbE SFP+/RJ45, 8x 1GbE                 | | [%](https://github.com/bb-qq/aqc111/issues/14) [%](https://github.com/bb-qq/aqc111/issues/30) |
-| [QNAP QSW-M804-4C](https://amzn.to/35ki1EN) | 4x 10GbE SFP+/RJ45, 4x 10GbE RJ45           | | |
+| Product                                     | Ports<br/>(RJ45 or SFP+ Combo)| Ports<br/>(SFP only)| Note | Users |
+|---------------------------------------------|--------------------------|------------------|------|-------|
+| [QNAP QSW-2104-2T](https://amzn.to/3rEvtuE) | 2x 10GbE RJ45, 4x 2.5GbE |                  | Looks good for 5GbE users, but no stock | |
+| [QNAP QSW-1105-5T](https://amzn.to/3An6K1Q) | 5x 2.5GbE                |                   | Broadcom BCM53161 Chipset | [*](https://github.com/bb-qq/r8152/issues/30#issuecomment-856534231) [*](https://github.com/bb-qq/r8152/issues/38) [*](https://github.com/bb-qq/r8152/issues/103) [*](https://github.com/bb-qq/r8152/issues/106) [*](https://github.com/bb-qq/r8152/issues/138) [*](https://github.com/bb-qq/r8152/issues/112) [*](https://github.com/bb-qq/r8152/issues/142) |
+| [QNAP QSW-M408-2C](https://amzn.to/3tRBEy8) | 2x 10GbE SFP+/RJ45, 8x 1GbE | 2x 10GbE SFP+ | [*](https://github.com/bb-qq/r8152/issues/119) |
+| [QNAP QSW-M408-4C](https://amzn.to/3GZ2DeL) | 4x 10GbE SFP+/RJ45, 8x 1GbE |                 | | [%](https://github.com/bb-qq/aqc111/issues/14) [%](https://github.com/bb-qq/aqc111/issues/30) |
+| [QNAP QSW-M804-4C](https://amzn.to/35ki1EN) | 4x 10GbE SFP+/RJ45, 4x 10GbE RJ45 |         | | |
 | [QNAP QSW-308-1C](https://amzn.to/3KDw7AY)  | 1x 10GbE SFP+/RJ45, 2x 10GbE SFP+, 8x 1GbE  | | |
-| [Mikrotik CRS305-1G-4S+IN](https://amzn.to/3fNdcp9) | 4x 10GbE SFP+, 1x GbE               | Cost performance is good for SFP+/DAS cable environment | [*](https://github.com/bb-qq/r8152/issues/7) [*](https://github.com/bb-qq/r8152/issues/51) |
-| [TP-LINK TL-SG105-M2](https://amzn.to/3fMSbuT) | 5x 2.5GbE                                | | [*](https://github.com/bb-qq/r8152/issues/164) [*](https://github.com/bb-qq/r8152/issues/182) [*](https://github.com/bb-qq/r8152/issues/180) |
-| [Netgear MS510TX](https://amzn.to/3AqCG5p)  | 1x 10GbE SFP+/RJ45, 2x 5GbE, 2x 2.5GbE 8x 1GbE  | | [*](https://github.com/bb-qq/r8152/issues/58) [*](https://github.com/bb-qq/r8152/issues/43) [*](https://github.com/bb-qq/r8152/issues/44) |
-| [Netgear GS110MX](https://amzn.to/3fNk9qf) | 2x 10GbE RJ45, 8x GbE                        | | [*](https://github.com/bb-qq/r8152/issues/165) [%](https://github.com/bb-qq/aqc111/issues/37) |
-| [Netgear XS508M](https://amzn.to/3GUwq8t)  | 1x 10GbE SFP+/RJ45, 7x 10GbE RJ45            | | [*](https://github.com/bb-qq/r8152/issues/57) |
-| [Ubiquiti UDM Pro](https://amzn.to/3rGdAvs) | 2x 10GbE SFP+, 9x GbE                       | | [%](https://github.com/bb-qq/aqc111/issues/37) |
-| [Ubiquiti USW-Aggregation](https://amzn.to/3IrUyQ7) | 8x 10GbE SFP+ | | [%](https://github.com/bb-qq/aqc111/issues/41) |
-| [Ubiquiti US-XG-6PoE](https://amzn.to/3rAZFqc) | 2x 10GbE SFP+, 4x 10GbE RJ45(PoE)     | | [%](https://github.com/bb-qq/aqc111/issues/23) |
-| [Ubiquiti USW-Pro-24-PoE](https://amzn.to/3GW3JrN) | 2x 10GbE SFP+, 24x GbE RJ45(8x PoE) | | [*](https://github.com/bb-qq/r8152/issues/132) |
+| [Mikrotik CRS305-1G-4S+IN](https://amzn.to/3fNdcp9) | 1x GbE       | 4x 10GbE SFP+            | Cost performance is good for SFP+/DAS cable environment | [*](https://github.com/bb-qq/r8152/issues/7) [*](https://github.com/bb-qq/r8152/issues/51) |
+| [TP-LINK TL-SG105-M2](https://amzn.to/3fMSbuT) | 5x 2.5GbE        |                        | | [*](https://github.com/bb-qq/r8152/issues/164) [*](https://github.com/bb-qq/r8152/issues/182) [*](https://github.com/bb-qq/r8152/issues/180) |
+| [Netgear MS510TX](https://amzn.to/3AqCG5p)  | 1x 10GbE SFP+/RJ45, 2x 5GbE, 2x 2.5GbE 8x 1GbE |  | | [*](https://github.com/bb-qq/r8152/issues/58) [*](https://github.com/bb-qq/r8152/issues/43) [*](https://github.com/bb-qq/r8152/issues/44) |
+| [Netgear GS110MX](https://amzn.to/3fNk9qf) | 2x 10GbE RJ45, 8x GbE |                       | | [*](https://github.com/bb-qq/r8152/issues/165) [%](https://github.com/bb-qq/aqc111/issues/37) |
+| [Netgear XS508M](https://amzn.to/3GUwq8t)  | 1x 10GbE SFP+/RJ45, 7x 10GbE RJ45 |           | | [*](https://github.com/bb-qq/r8152/issues/57) |
+| [Ubiquiti UDM Pro](https://amzn.to/3rGdAvs) | 9x GbE         | 2x 10GbE SFP+              | | [%](https://github.com/bb-qq/aqc111/issues/37) |
+| [Ubiquiti USW-Aggregation](https://amzn.to/3IrUyQ7) | | 8x 10GbE SFP+ | | [%](https://github.com/bb-qq/aqc111/issues/41) |
+| [Ubiquiti US-XG-6PoE](https://amzn.to/3rAZFqc) | 4x 10GbE RJ45(PoE)   | 2x 10GbE SFP+,  | | [%](https://github.com/bb-qq/aqc111/issues/23) |
+| [Ubiquiti USW-Pro-24-PoE](https://amzn.to/3GW3JrN) | 24x GbE RJ45(8x PoE) | 2x 10GbE SFP+ | | [*](https://github.com/bb-qq/r8152/issues/132) |
