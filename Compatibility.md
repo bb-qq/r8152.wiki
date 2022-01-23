@@ -1,6 +1,12 @@
-This page is a list of reports from users. Reports are accepted [this thread](https://github.com/bb-qq/r8152/issues/135). I would appreciate it if you join here!
+This page summarizes the reports from users to investigate whether your hardware supports this driver or not. And you can find which ethernet dongle is popular.
 
-If you visited here from some forums, please share URLs of them. I will gather reports from there and add them to this page.
+You may also be interested in [Popular Switches](https://github.com/bb-qq/r8152/wiki/Popular-Switches) page to upgrade your network.
+
+# Contributions
+
+Reports are accepted in [this thread](https://github.com/bb-qq/r8152/issues/135). Of course, creating an individual issue to explain details is welcome. I would appreciate it if you join here!
+
+If you visited here from some external forums, please share URLs of them. I will gather reports from there and add them to this page.
 
 # Meaning of Status
 
@@ -17,10 +23,10 @@ If you visited here from some forums, please share URLs of them. I will gather r
 * **Slow**
   * The device works, but it has performance issues
 
-# Compatibility table of ethernet dongles
+# Compatibility table
 
-* Older models or models that come with less memory seem to have stability/performance issues on the USB Host controller or kernel driver.
-  * However, since hardware seems to have individual differences, it is difficult to say whether it will work on your hardware or not.
+* Older models or models that come with less memory seem to have stability/performance issues of the USB Host controller or kernel driver.
+  * However, since hardware seems to have individual differences, it is difficult to say whether drivers will work on your hardware or not.
 * If you find the same configuration as yours in this table and want further information, click the "Status" and ask the author of its report.
 
 | DS model               | product                                         | Status report             | Note |
