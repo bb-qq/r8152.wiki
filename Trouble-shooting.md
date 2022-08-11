@@ -22,6 +22,14 @@ For example, the following products would be good (I don't actually have any.)
 * [StarTech.com 4 Port USB 3.0 Hub SuperSpeed 5Gbps ST4300MINI](https://amzn.to/3PejwoX)
 * [ANRANK USB 3.0 Female to Dual USB Male Extra Power Data Extension Cord Adapter Splitter Y-Cable Black](https://amzn.to/3JN8s0X)
 
+## Do not use USB adapters with L-shaped connectors or USB extension cables.
+
+Synology's USB ports are sensitive to noise, so you should not use these accessories even if they are of acceptable quality for PC use.
+
+## Reverse the orientation of the Type-C connector.
+
+Some dongles have a USB Type-C port and are shipped with a Type-C to Type-A converter cable, but some of these cables may result in a USB 2.0 connection if the wrong side is used.
+
 ## Try a direct connection to a PC
 
 Some switches sometimes fail to auto-negotiate the Multi-Giga link or may cause compatibility issues with the SFP transceiver module. Connecting without a Switch eliminates this possibility.
@@ -33,7 +41,7 @@ Some switches sometimes fail to auto-negotiate the Multi-Giga link or may cause 
 Changing configurations can cause cable quality issues even if there are no problems with other hardware. 
 Category 5e/6/6A cables are required in a Multi-Giga environment. Category 7 cables are almost a scam and should not be used.
 
-In balance of quality and cost, I personally recommend the following products:
+In the balance of quality and cost, I personally recommend the following products:
 
 * [Cat6A Ethernet Patch Cable](https://amzn.to/3QrFGoW) by Monoprice 
 * [Cat6 Ethernet Patch Cable](https://store.ui.com/collections/unifi-accessories/products/unifi-ethernet-patch-cable-with-bendable-booted-rj45) by Ubiquiti Networks 
