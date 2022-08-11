@@ -19,7 +19,7 @@ This page is a compilation of information about Ethernet switches extracted from
 | [TP-LINK TL-SG105-M2](https://amzn.to/3fMSbuT) | 5x 2.5GbE        |                        | | [*](https://github.com/bb-qq/r8152/issues/164) [*](https://github.com/bb-qq/r8152/issues/182) [*](https://github.com/bb-qq/r8152/issues/180) |
 | [TRENDnet TEG-S350](https://amzn.to/3JNpGvt) | 5x 2.5GbE | | | [*](https://github.com/bb-qq/r8152/issues/135#issuecomment-1094271579) [*](https://github.com/bb-qq/r8152/issues/161#issue-1031865602) [*](https://github.com/bb-qq/r8152/issues/184#issue-1102996351) |
 | [TRENDnet TEG-S380](https://amzn.to/3JTuSxS) | 8x 2.5GbE | | | [*](https://github.com/bb-qq/r8152/issues/135#issuecomment-1121702196) [*](https://github.com/bb-qq/r8152/issues/222#issue-1247471851) |
-| [TRENDnet TEG-S762](https://amzn.to/3JNpGvt) | 2x 10GbE RJ45,<br/>4x 2.5GbE | | | |
+| [TRENDnet TEG-S762](https://amzn.to/3JNpGvt) | 2x 10GbE RJ45,<br/>4x 2.5GbE | | | expensive than QNAP QSW-2104-2T |
 | [TRENDnet TEG-S750](https://amzn.to/3JNpGvt) | 5x 10GbE RJ45 | | | |
 | [TRENDnet TEG-S708](https://amzn.to/3BW6d9I) | 8x 10GbE RJ45 | | | |
 | [Netgear MS510TX](https://amzn.to/3AqCG5p)  | 1x 10GbE SFP+/RJ45,<br/>2x 5GbE,<br/>2x 2.5GbE 8x 1GbE |  | | [*](https://github.com/bb-qq/r8152/issues/58) [*](https://github.com/bb-qq/r8152/issues/43) [*](https://github.com/bb-qq/r8152/issues/44) |
