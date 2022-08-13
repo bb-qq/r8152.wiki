@@ -39,12 +39,20 @@ Some switches sometimes fail to auto-negotiate the Multi-Giga link or may cause 
 Your NIC, switch, or router may have a newer version of firmware or drivers than the version that came with it when it shipped. Also, the version available on the vendor's page is often newer than the version distributed via Windows Update.
 
 * [Marvell(Aquantia) Drivers & Firmwares](https://www.marvell.com/support/downloads.html#)
-  * The Latest firmware for QNAP QNA-UC5G1T and other AQC111U-based products is also available.
+  * The latest firmware for QNAP QNA-UC5G1T and other AQC111U-based products is also available.
 * [Realtek Drivers](https://www.realtek.com/ja/downloads)
 * [Intel® Network Adapter Driver for Windows® 10](https://www.intel.co.jp/content/www/jp/ja/download/18293/intel-network-adapter-driver-for-windows-10.html)
 * [TP-Link Download Center](https://www.tp-link.com/us/support/download/)
 * [MikroTik Software Downloads](https://mikrotik.com/download)
 * [ASUS - How to update the firmware](https://www.asus.com/support/FAQ/1008000/)
+
+## Disable Thermal Throttling(aqc111 specific)
+
+The aqc111u has a feature that automatically drops the link speed when the chip gets high temperatures. This feature is enabled by default and should be left enabled as much as possible, but you may want to disable it to isolate the cause of the problem. In that case, execute the following command on the terminal and then Stop&Run the driver from the Package Center.
+
+```
+sudo 'echo off > /var/packages/aqc111/etc/flag-thermal_throttling'
+```
 
 # Performance issues
 
@@ -67,3 +75,31 @@ USB transactions consume a lot of CPU power and have a high overhead. Transmitti
 In addition to the driver and physical layer, performance degradation can also be caused by the protocol layer (e.g., SMB) and server software. It is important to measure performance at the pure TCP/IP level to isolate these.
 
 iperf for Synology can be easily installed from [SynoCommunity](https://synocommunity.com/package/synocli-monitor).
+
+## Disable auto-negotiation
+
+All Ethernet devices have an auto-negotiation mechanism that automatically determines the link speed, but this mechanism can sometimes cause unstable operation due to interoperability issues between devices. This happens more often in a Multi-Giga environment.
+
+For example, to disable auto-negotiation and fix the link speed to 1gbps, do the following.
+
+```
+sudo ethtool -s eth2 speed 1000 duplex full autoneg on
+```
+
+### Fix to 2.5gbps (r8152 specific)
+
+The above command cannot be used to operate the 2.5gbps link for the r8152 driver. Use the following commands.
+
+```
+sudo ethtool -s eth2 autoneg on advertise 0x802f
+```
+
+## Disable Low-Power mode (aqc111 specific)
+
+Starting with version 1.3.3.0-6, low power mode is enabled by default in favor of stability.
+
+To disable it, execute the following command on the terminal and then Stop&Run the driver from the Package Center.
+
+```
+sudo 'echo on > /var/packages/aqc111/etc/flag-low_power_5g'
+```
