@@ -46,12 +46,28 @@ Your NIC, switch, or router may have a newer version of firmware or drivers than
 * [MikroTik Software Downloads](https://mikrotik.com/download)
 * [ASUS - How to update the firmware](https://www.asus.com/support/FAQ/1008000/)
 
-## Disable Thermal Throttling(aqc111 specific)
+## Configure parameters of the driver
+
+### Disable Thermal Throttling (aqc111 specific)
 
 The aqc111u has a feature that automatically drops the link speed when the chip gets high temperatures. This feature is enabled by default and should be left enabled as much as possible, but you may want to disable it to isolate the cause of the problem. In that case, execute the following command on the terminal and then Stop&Run the driver from the Package Center.
 
 ```
 sudo 'echo off > /var/packages/aqc111/etc/flag-thermal_throttling'
+```
+
+### Change size of ring buffer
+
+For more information on the RX ring buffer, see [the explanation page by RedHat](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/configuring_and_managing_networking/monitoring-and-tuning-the-rx-ring-buffer_configuring-and-managing-networking#increasing-the-rx-ring-buffer-to-reduce-a-high-packet-drop-rate_monitoring-and-tuning-the-rx-ring-buffer).
+
+Show Ring parameter
+```
+sudo ethtool -g eth2
+```
+
+Changes the number of ring entries for the Rx ring.
+```
+sudo ethtool -G eth2 rx 100
 ```
 
 # Performance issues
