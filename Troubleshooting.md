@@ -1,6 +1,6 @@
-If your situation does not improve by trying the solutions here, or if you cannot find the cause of your issue, it may be an issue on Synology's side (USB xHCI host controller hardware or its driver).
+This page summarizes what you should try when you encounter performance or stability issues.
 
-In that case, there is no solution at this time.
+If your situation does not improve by trying the solutions here, or if you cannot find the cause of your issue, it may be an issue on Synology's side (USB xHCI host controller hardware or its driver). In that case, there is no solution at this time.
 
 Reports from other users may helpful in guessing whether the problem is on the Synology side.
 
@@ -33,6 +33,18 @@ Some dongles have a USB Type-C port and are shipped with a Type-C to Type-A conv
 ## Try a direct connection to a PC
 
 Some switches sometimes fail to auto-negotiate the Multi-Giga link or may cause compatibility issues with the SFP transceiver module. Connecting without a Switch eliminates this possibility.
+
+## Use the latest drivers and firmware
+
+Your NIC, switch, or router may have a newer version of firmware or drivers than the version that came with it when it shipped. Also, the version available on the vendor's page is often newer than the version distributed via Windows Update.
+
+* [Marvell(Aquantia) Drivers & Firmwares](https://www.marvell.com/support/downloads.html#)
+  * The Latest firmware for QNAP QNA-UC5G1T and other AQC111U-based products is also available.
+* [Realtek Drivers](https://www.realtek.com/ja/downloads)
+* [Intel® Network Adapter Driver for Windows® 10](https://www.intel.co.jp/content/www/jp/ja/download/18293/intel-network-adapter-driver-for-windows-10.html)
+* [TP-Link Download Center](https://www.tp-link.com/us/support/download/)
+* [MikroTik Software Downloads](https://mikrotik.com/download)
+* [ASUS - How to update the firmware](https://www.asus.com/support/FAQ/1008000/)
 
 # Performance issues
 
