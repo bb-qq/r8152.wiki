@@ -56,20 +56,6 @@ The aqc111u has a feature that automatically drops the link speed when the chip 
 sudo 'echo off > /var/packages/aqc111/etc/flag-thermal_throttling'
 ```
 
-### Change size of ring buffer
-
-For more information on the RX ring buffer, see [the explanation page by RedHat](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/configuring_and_managing_networking/monitoring-and-tuning-the-rx-ring-buffer_configuring-and-managing-networking#increasing-the-rx-ring-buffer-to-reduce-a-high-packet-drop-rate_monitoring-and-tuning-the-rx-ring-buffer).
-
-Show Ring parameter
-```
-sudo ethtool -g eth2
-```
-
-Changes the number of ring entries for the Rx ring.
-```
-sudo ethtool -G eth2 rx 100
-```
-
 # Performance issues
 
 ## Try a different ethernet cable
@@ -110,7 +96,9 @@ The above command cannot be used to operate the 2.5gbps link for the r8152 drive
 sudo ethtool -s eth2 autoneg on advertise 0x802f
 ```
 
-## Disable Low-Power mode (aqc111 specific)
+## Configure parameters of the driver
+
+### Disable Low-Power mode (aqc111 specific)
 
 Starting with version 1.3.3.0-6, low power mode is enabled by default in favor of stability.
 
@@ -118,4 +106,18 @@ To disable it, execute the following command on the terminal and then Stop&Run t
 
 ```
 sudo 'echo on > /var/packages/aqc111/etc/flag-low_power_5g'
+```
+
+### Change size of ring buffer
+
+For more information on the RX ring buffer, see [the explanation page by RedHat](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/configuring_and_managing_networking/monitoring-and-tuning-the-rx-ring-buffer_configuring-and-managing-networking#increasing-the-rx-ring-buffer-to-reduce-a-high-packet-drop-rate_monitoring-and-tuning-the-rx-ring-buffer).
+
+Show Ring parameter
+```
+sudo ethtool -g eth2
+```
+
+Changes the number of ring entries for the Rx ring.
+```
+sudo ethtool -G eth2 rx 100
 ```
