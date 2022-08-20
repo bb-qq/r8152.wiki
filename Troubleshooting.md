@@ -61,7 +61,7 @@ sudo 'echo off > /var/packages/aqc111/etc/flag-thermal_throttling'
 ## Try a different ethernet cable
 
 Changing configurations can cause cable quality issues even if there are no problems with other hardware. 
-Category 5e/6/6A cables are required in a Multi-Giga environment. Category 7 cables are almost a scam and should not be used.
+Category 5e/6/6A cables are required in a Multi-Giga environment. Category 6A is recommended for longer(> 3m) cables. **Category 7 cables are almost a scam and should not be used**.
 
 In the balance of quality and cost, I personally recommend the following products:
 
