@@ -17,9 +17,10 @@ Front ports tend to be more stable, but some users have reported they got better
 
 In some environments, the power supply of USB ports may be insufficient. It causes forcing the device into the slow/low-power mode or stopping.
 
-For example, the following products would be good (I don't actually have any.)
+For example, the following products would be good.
 
-* [StarTech.com 4 Port USB 3.0 Hub SuperSpeed 5Gbps ST4300MINI](https://amzn.to/3PejwoX)
+* [SABRENT 4-Port USB 3.0 Hub with Individual LED Lit Power Switches, Includes 5V/2.5A Power Adapter (HB-UMP3)](https://amzn.to/3wpXrNN)
+  * Examples of symptoms improved by this product: [#1](https://github.com/bb-qq/r8152/issues/43#issuecomment-1224669003)
 * [ANRANK USB 3.0 Female to Dual USB Male Extra Power Data Extension Cord Adapter Splitter Y-Cable Black](https://amzn.to/3JN8s0X)
 
 ## Do not use USB adapters with L-shaped connectors or USB extension cables.
