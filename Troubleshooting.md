@@ -115,7 +115,7 @@ If `ethtool` does not report the expected link speed, disable auto-negotiation b
 For example, to disable auto-negotiation and fix the link speed to 1gbps, do the following.
 
 ```
-sudo ethtool -s eth2 speed 1000 duplex full autoneg on
+sudo ethtool -s eth2 speed 1000 duplex full autoneg off
 ```
 
 When you connect the device to the PC directly or your switch has the feature to fix link speed, it would be better to specify link speeds on those opposing devices.
