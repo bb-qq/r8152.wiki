@@ -83,11 +83,42 @@ iperf for Synology can be easily installed from [SynoCommunity](https://synocomm
 
 All Ethernet devices have an auto-negotiation mechanism that automatically determines the link speed, but this mechanism can sometimes cause unstable operation due to interoperability issues between devices. This happens more often in a Multi-Giga environment.
 
+To check whether auto-negotiation works correctly, use `ethtool` command. 
+
+```
+Settings for eth2:
+        Supported ports: [ TP MII ]
+        Supported link modes:   100baseT/Full
+                                1000baseT/Full
+        Supported pause frame use: No
+        Supports auto-negotiation: Yes
+        Supported FEC modes: Not reported
+        Advertised link modes:  100baseT/Full
+                                1000baseT/Full
+        Advertised pause frame use: No
+        Advertised auto-negotiation: Yes
+        Advertised FEC modes: Not reported
+        Speed: 5000Mb/s
+        Duplex: Full
+        Port: MII
+        PHYAD: 0
+        Transceiver: internal
+        Auto-negotiation: on
+Cannot get wake-on-lan settings: Operation not permitted
+        Current message level: 0x00000007 (7)
+                               drv probe link
+        Link detected: yes
+```
+
+If `ethtool` does not report the expected link speed, disable auto-negotiation by explicitly specifying the link speed.
+
 For example, to disable auto-negotiation and fix the link speed to 1gbps, do the following.
 
 ```
 sudo ethtool -s eth2 speed 1000 duplex full autoneg on
 ```
+
+When you connect the device to the PC directly or your switch has the feature to fix link speed, it would be better to specify link speeds on those opposing devices.
 
 ### Fix to 2.5gbps (r8152 specific)
 
