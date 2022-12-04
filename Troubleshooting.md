@@ -31,6 +31,12 @@ Synology's USB ports are sensitive to noise, so you should not use these accesso
 
 Some dongles have a USB Type-C port and are shipped with a Type-C to Type-A converter cable, but some of these cables may result in a USB 2.0 connection if the wrong side is used.
 
+## Remove all other USB devices
+
+Ethernet devices tend to be sensitive to other USB devices in terms of communication characteristics and power consumption.
+
+If the device is unstable, disconnect other USB devices to isolate the problem and see what happens.
+
 ## Try a direct connection to a PC
 
 Some switches sometimes fail to auto-negotiate the Multi-Giga link or may cause compatibility issues with the SFP transceiver module. Connecting without a Switch eliminates this possibility.
