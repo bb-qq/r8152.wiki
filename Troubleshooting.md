@@ -1,8 +1,8 @@
-This page summarizes what you should try when you encounter performance or stability issues.
+This page summarizes what you should try when facing performance or stability issues.
 
 If your situation does not improve by trying the solutions here, or if you cannot find the cause of your issue, it may be an issue on Synology's side (USB xHCI host controller hardware or its driver). In that case, there is no solution at this time.
 
-Reports from other users may helpful in guessing whether the problem is on the Synology side.
+Reports from other users may be helpful in guessing whether the problem is on the Synology side.
 
 * [Compatibility of r8152-based hardwares](https://github.com/bb-qq/r8152/wiki/Compatibility)
 * [Compatibility of aqc111-based hardwares](https://github.com/bb-qq/aqc111/wiki/Compatibility)
@@ -77,13 +77,13 @@ USB transactions consume a lot of CPU power and have a high overhead. Transmitti
 
 In addition to the driver and physical layer, performance degradation can also be caused by the protocol layer (e.g., SMB) and server software. It is important to measure performance at the pure TCP/IP level to isolate these.
 
-iperf for Synology can be easily installed from [SynoCommunity](https://synocommunity.com/package/synocli-monitor).
+The iperf for Synology can be easily installed from [SynoCommunity](https://synocommunity.com/package/synocli-monitor).
 
 ## Disable auto-negotiation
 
 All Ethernet devices have an auto-negotiation mechanism that automatically determines the link speed, but this mechanism can sometimes cause unstable operation due to interoperability issues between devices. This happens more often in a Multi-Giga environment.
 
-To check whether auto-negotiation works correctly, use `ethtool` command. 
+To check whether auto-negotiation works correctly, use the `ethtool` command. 
 
 ```
 Settings for eth2:
@@ -140,7 +140,7 @@ To disable it, execute the following command on the terminal and then Stop&Run t
 sudo 'echo on > /var/packages/aqc111/etc/flag-low_power_5g'
 ```
 
-### Change size of ring buffer
+### Change the size of the ring buffer
 
 For more information on the RX ring buffer, see [the explanation page by RedHat](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/configuring_and_managing_networking/monitoring-and-tuning-the-rx-ring-buffer_configuring-and-managing-networking#increasing-the-rx-ring-buffer-to-reduce-a-high-packet-drop-rate_monitoring-and-tuning-the-rx-ring-buffer).
 
