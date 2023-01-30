@@ -63,17 +63,18 @@ The aqc111u has a feature that automatically drops the link speed when the chip 
 sudo 'echo off > /var/packages/aqc111/etc/flag-thermal_throttling'
 ```
 
-# Performance issues
-
 ## Try a different ethernet cable
 
-Changing configurations can cause cable quality issues even if there are no problems with other hardware. 
-Category 5e/6/6A cables are required in a Multi-Giga environment. Category 6A is recommended for longer(> 3m) cables. **Category 7 cables are almost a scam and should not be used**.
+Category 5e/6/6A cables are required in a Multi-Giga environment. Category 6A is recommended for longer(> 3m) cables. **Category 7/8 cables are almost a SCAM and should not be used**.
+
+Also, changes in hardware configuration may surface quality problems that the cable originally had. If you are using an old cable, I recommend trying a new cable.
 
 In the balance of quality and cost, I personally recommend the following products:
 
 * [Cat6A Ethernet Patch Cable](https://amzn.to/3QrFGoW) by Monoprice 
 * [Cat6 Ethernet Patch Cable](https://store.ui.com/collections/unifi-accessories/products/unifi-ethernet-patch-cable-with-bendable-booted-rj45) by Ubiquiti Networks 
+
+# Performance issues
 
 ## Increase MTU
 
