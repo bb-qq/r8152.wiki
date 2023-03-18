@@ -60,7 +60,7 @@ Your NIC, switch, or router may have a newer version of firmware or drivers than
 The aqc111u has a feature that automatically drops the link speed when the chip gets high temperatures. This feature is enabled by default and should be left enabled as much as possible, but you may want to disable it to isolate the cause of the problem. In that case, execute the following command on the terminal and then Stop&Run the driver from the Package Center.
 
 ```
-sudo 'echo off > /var/packages/aqc111/etc/flag-thermal_throttling'
+echo off | sudo tee /var/packages/aqc111/etc/flag-thermal_throttling
 ```
 
 ## Try a different ethernet cable
@@ -144,7 +144,7 @@ Starting with version 1.3.3.0-6, low power mode is enabled by default in favor o
 To disable it, execute the following command on the terminal and then Stop&Run the driver from the Package Center.
 
 ```
-sudo 'echo on > /var/packages/aqc111/etc/flag-low_power_5g'
+echo on | sudo tee /var/packages/aqc111/etc/flag-low_power_5g
 ```
 
 ### Change the size of the ring buffer
