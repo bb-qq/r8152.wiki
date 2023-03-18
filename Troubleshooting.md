@@ -86,6 +86,12 @@ In addition to the driver and physical layer, performance degradation can also b
 
 The iperf for Synology can be easily installed from [SynoCommunity](https://synocommunity.com/package/synocli-monitor).
 
+## Enable SMB3
+
+If the file transfer rate to and from Windows is slow, try [setting the SMB protocol version](https://kb.synology.com/en-vn/DSM/help/DSM/AdminCenter/file_winmacnfs_win) set to a higher version.
+
+Also please note that if you are using a larger MTU, the version should be set to `SMB2 and Large MTU` or `SMB3`.
+
 ## Disable auto-negotiation
 
 All Ethernet devices have an auto-negotiation mechanism that automatically determines the link speed, but this mechanism can sometimes cause unstable operation due to interoperability issues between devices. This happens more often in a Multi-Giga environment.
