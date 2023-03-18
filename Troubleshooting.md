@@ -135,6 +135,12 @@ The above command cannot be used to operate the 2.5gbps link for the r8152 drive
 sudo ethtool -s eth2 autoneg on advertise 0x802f
 ```
 
+### Check your transceiver (if you are using SFP+)
+
+Some transceivers link up at 2.5Gbps/5Gbps even though they do not support MultiGiga (IEEE 802.3bz). While these products may appear to work, they do not provide enough performance.
+
+So carefully check the vendor's page for specifications and information about the combination with your switch.
+
 ## Configure parameters of the driver
 
 ### Disable Low-Power mode (aqc111 specific)
