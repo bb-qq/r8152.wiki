@@ -46,7 +46,8 @@ Some switches sometimes fail to auto-negotiate the Multi-Giga link or may cause 
 Your NIC, switch, or router may have a newer version of firmware or drivers than the version that came with it when it shipped. Also, the version available on the vendor's page is often newer than the version distributed via Windows Update.
 
 * [Marvell(Aquantia) Drivers & Firmwares](https://www.marvell.com/support/downloads.html#)
-  * The latest firmware for QNAP QNA-UC5G1T and other AQC111U-based products is also available.
+* [QNAP Download Center](https://www.qnap.com/en-us/download?model=qna-uc5g1t&category=firmware)
+  * [QNA-UC5G1T FW 3.1.6](https://download.qnap.com/Storage/QNA-UC5G1T/QNA-UC5G1T_FW_3.1.6.zip)
 * [Realtek Drivers](https://www.realtek.com/ja/downloads)
 * [Intel® Network Adapter Driver for Windows® 10](https://www.intel.co.jp/content/www/jp/ja/download/18293/intel-network-adapter-driver-for-windows-10.html)
 * [TP-Link Download Center](https://www.tp-link.com/us/support/download/)
