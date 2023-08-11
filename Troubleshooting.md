@@ -77,6 +77,23 @@ In the balance of quality and cost, I personally recommend the following product
 
 # Performance issues
 
+## Check the protocol version of the USB connection
+
+You can confirm the protocol version of your device using by `lsusb` command.
+
+```
+|__1-3 1c04:0015:0101 00 2.10 480MBit/s 500mA 1IF (QNAP QNAP QNA-UC5G1T USB to 5GbE Adapter 2BI03114)
+```
+
+For example, `2.10 480MBit/s` indicates that the device using USB 2(480Mbps). In this situation, sufficient speed cannot be obtained.
+
+To use USB 3, change the connection port (blue ports are USB 3) or change the USB cable. (if the cable is detachable)
+
+When USB 3 is used, `3.20 5000MBit/s` will appear as shown below.
+```
+  |__2-1         1c04:0015:0101 00  3.20 5000MBit/s 896mA 1IF (QNAP QNAP QNA-UC5G1T USB to 5GbE Adapter 2BI03114)
+```
+
 ## Increase MTU
 
 USB transactions consume a lot of CPU power and have a high overhead. Transmitting more data in a single packet at a time may reduce this overhead and improve performance.
