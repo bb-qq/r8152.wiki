@@ -96,7 +96,18 @@ When USB 3 is used, `3.20 5000MBit/s` will appear as shown below.
 
 ## Increase MTU
 
-USB transactions consume a lot of CPU power and have a high overhead. Transmitting more data in a single packet at a time may reduce this overhead and improve performance.
+USB transactions consume a lot of CPU power and have a high overhead. Transmitting more data in a single packet at a time may reduce this overhead and improve performance. There are also reports of lower power consumption and lower device temperatures.
+
+### About MTU configuration using GUI
+
+Whether Jumbo Frame can be configured in the DSM's GUI for additional Ethernet devices connected via USB depends on whether the model's built-in Ethernet device supports Jumbo Frame.
+
+You can check if your model supports Jumbo Frame with the following command
+
+```
+/bin/get_key_value /etc.defaults/synoinfo.conf supportMTU
+```
+If not supported, perhaps setting `supportMTU` to `yes` in `synoinfo.conf` could force it to be configurable via GUI, but this is risky since it directly rewrites system files. It would be safer to register a script that sets the MTU directly by `ifconfig` to Task Scheduler.
 
 ## Measuring performance with iperf
 
