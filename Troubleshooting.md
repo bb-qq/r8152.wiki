@@ -201,3 +201,27 @@ Changes the number of ring entries for the Rx ring.
 ```
 sudo ethtool -G eth2 rx 100
 ```
+
+# Other Issues
+
+## Hot plugging does not work
+
+The hot plug feature is disabled by default. To enable it, execute the following command:
+
+```
+sudo bash /var/packages/r8152/scripts/install-udev-rules
+```
+or 
+```
+sudo bash /var/packages/aqc111/scripts/install-udev-rules
+```
+
+**Note**: **This command modifies the system files of the DSM**. Uninstalling the driver package will discard that change.
+
+## Multiple identical devices do not work
+
+Please enable the hot plug feature described above.
+
+Since the same products have the same serial number, connecting them to one NAS at the same time will trigger the workaround process of the Linux kernel. This will prevent recognition. Using the hot plug feature avoids this problem.
+
+This is not a problem when combining different products.
