@@ -94,6 +94,8 @@ When USB 3 is used, `3.20 5000MBit/s` will appear as shown below.
   |__2-1         1c04:0015:0101 00  3.20 5000MBit/s 896mA 1IF (QNAP QNAP QNA-UC5G1T USB to 5GbE Adapter 2BI03114)
 ```
 
+Also on some USB Type-C cables, only half of the USB3 pins of the connector are soldered. Please note that such cables have two sides.
+
 ## Increase MTU
 
 USB transactions consume a lot of CPU power and have a high overhead. Transmitting more data in a single packet at a time may reduce this overhead and improve performance. There are also reports of lower power consumption and lower device temperatures.
