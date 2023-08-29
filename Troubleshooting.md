@@ -94,7 +94,11 @@ When USB 3 is used, `3.20 5000MBit/s` will appear as shown below.
   |__2-1         1c04:0015:0101 00  3.20 5000MBit/s 896mA 1IF (QNAP QNAP QNA-UC5G1T USB to 5GbE Adapter 2BI03114)
 ```
 
-Also on some USB Type-C cables, only half of the USB3 pins of the connector are soldered. Please note that such cables have two sides.
+**Note:**
+
+* On some USB Type-C cables, only half of the USB3 pins of the connector are soldered. Please note that such cables have two sides.
+* USB3 devices are recognized as USB 2.0 when the connector is inserted slowly into the port. It is not necessary to insert it very quickly but avoid inserting it slowly.
+  * ref: [USB 3.0 Device is Recognized as USB 2.0 on a Dell system](https://www.dell.com/support/kbdoc/en-us/000135207/usb-3-0-device-is-recognized-as-usb-2-0-on-a-dell-system)
 
 ## Increase MTU
 
