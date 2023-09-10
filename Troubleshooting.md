@@ -231,3 +231,13 @@ Please enable the hot plug feature described above.
 Since the same products have the same serial number, connecting them to one NAS at the same time will trigger the workaround process of the Linux kernel. This will prevent recognition. Using the hot plug feature avoids this problem.
 
 This is not a problem when combining different products.
+
+## How to investigate if the driver does not work properly
+
+You can debug the driver from the following information.
+
+* The outputs of `dmesg` and `lsusb`
+* `/var/packages/{r8152 or aqc111}/var/log/start-stop-status.log`
+
+When creating an Issue, attach this information to the Issue to help with the investigation.
+
