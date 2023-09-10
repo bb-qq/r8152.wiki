@@ -238,6 +238,7 @@ You can debug the driver from the following information.
 
 * The outputs of `dmesg` and `lsusb`
 * `/var/packages/{r8152 or aqc111}/var/log/start-stop-status.log`
+* `/var/log/synopkg.log`
 
 When creating an Issue, attach this information to the Issue to help with the investigation.
 
