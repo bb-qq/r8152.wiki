@@ -96,6 +96,8 @@ When USB 3 is used, `3.20 5000MBit/s` will appear as shown below.
 
 **Note:**
 
+* USB cables are available in two types: USB 2.0-compatible and USB 3.0-compatible. Be careful that if you use the cable not supplied with the product.
+  * Even if USB 3.0 compatibility is indicated, some products do not meet the required quality requirements, and some products may be false, for example, by using a false color for the connector.
 * On some USB Type-C cables, only half of the USB3 pins of the connector are soldered. Please note that such cables have two sides.
 * USB3 devices are recognized as USB 2.0 when the connector is inserted slowly into the port. It is not necessary to insert it very quickly but avoid inserting it slowly.
   * ref: [USB 3.0 Device is Recognized as USB 2.0 on a Dell system](https://www.dell.com/support/kbdoc/en-us/000135207/usb-3-0-device-is-recognized-as-usb-2-0-on-a-dell-system)
