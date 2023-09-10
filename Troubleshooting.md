@@ -208,7 +208,7 @@ Changes the number of ring entries for the Rx ring.
 sudo ethtool -G eth2 rx 100
 ```
 
-# Other Issues
+# Other Issues / Tips
 
 ## Hot plugging does not work
 
@@ -231,6 +231,18 @@ Please enable the hot plug feature described above.
 Since the same products have the same serial number, connecting them to one NAS at the same time will trigger the workaround process of the Linux kernel. This will prevent recognition. Using the hot plug feature avoids this problem.
 
 This is not a problem when combining different products.
+
+## Uninstall completely / full reinstallation
+
+To remove the driver completely, follow this procedure:
+
+1. Uninstall the driver package using Synology Package Center.
+2. Remove the `appconf` directory of the driver package.
+   * You can find the directory under the destination volume.
+   * For example, `/volume1/@appconf/r8152`
+3. Remove `spk_su` if you don't need the driver anymore.
+
+When you reinstall the driver, follow the same procedure as you did the first time you installed it, after the steps above.
 
 ## How to investigate if the driver does not work properly
 
