@@ -106,6 +106,8 @@ When USB 3 is used, `3.20 5000MBit/s` will appear as shown below.
 
 USB transactions consume a lot of CPU power and have a high overhead. Transmitting more data in a single packet at a time may reduce this overhead and improve performance. There are also reports of lower power consumption and lower device temperatures.
 
+Do not forget to increase MTU on the other side of communication.
+
 ### About MTU configuration using GUI
 
 Whether Jumbo Frame can be configured in the DSM's GUI for additional Ethernet devices connected via USB depends on whether the model's built-in Ethernet device supports Jumbo Frame.
