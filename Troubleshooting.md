@@ -245,6 +245,8 @@ To remove the driver completely, follow this procedure:
    * You can find the directory under the destination volume.
    * For example, `/volume1/@appconf/r8152`
 3. Remove `spk_su` if you don't need the driver anymore.
+4. Reboot the system.
+   * Required to ensure unloading of kernel modules.
 
 When you reinstall the driver, follow the same procedure as you did the first time you installed it, after the steps above.
 
