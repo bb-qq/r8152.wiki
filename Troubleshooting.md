@@ -256,7 +256,10 @@ You can debug the driver from the following information.
 
 * The outputs of `dmesg` and `lsusb`
 * `/var/packages/{r8152 or aqc111}/var/log/start-stop-status.log`
+  * Please note that the **entire log is required** for investigation.
+  * If the log file is too large, delete it first and restart the driver manually.
 * `/var/log/synopkg.log`
+
 
 When creating an Issue, attach this information to the Issue to help with the investigation.
 
