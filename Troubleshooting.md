@@ -263,3 +263,9 @@ You can debug the driver from the following information.
 
 When creating an Issue, attach this information to the Issue to help with the investigation.
 
+## for ARPL users
+
+There are some reports that a driver included in ARPL causes conflict issues. Follow the steps in this article to disable `cdc_ncm`.
+https://mi-d.cn/5556
+
+Note: `cdc_ncm` allows Realtek devices to operate in CDC-compatible mode, but does not provide sufficient performance.
