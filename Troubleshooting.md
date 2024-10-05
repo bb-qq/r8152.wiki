@@ -172,13 +172,21 @@ sudo ethtool -s eth2 speed 1000 duplex full autoneg off
 
 When you connect the device to the PC directly or your switch has the feature to fix link speed, it would be better to specify link speeds on those opposing devices.
 
-### Fix to 2.5gbps (r8152 specific)
+### Fix to 2.5Gbps/5Gbps (r8152 specific)
 
-The above command cannot be used to operate the 2.5gbps link for the r8152 driver. Use the following commands.
+The above command cannot be used to operate the 2.5Gbps/5Gbps link for the r8152 driver. You can use the following commands.
 
 ```
-sudo ethtool -s eth2 autoneg on advertise 0x802f
+2.5G before kernel v4.10
+# ethtool -s eth0 autoneg on advertise 0x802f
+
+2.5G for kernel v4.10 and later
+# ethtool -s eth0 autoneg on advertise 0x80000000002f
+
+5G for kernel v4.10 and later (Couldn't be supported before kernel v4.10)
+# ethtool -s eth0 autoneg on advertise 0x180000000002f
 ```
+Your kernel version can be identified by `uname -a`.
 
 ### Check your transceiver (if you are using SFP+)
 
