@@ -270,6 +270,9 @@ You can debug the driver from the following information.
 
 
 When creating an Issue, attach this information to the Issue to help with the investigation.
+## Wake-On-Lan does not work
+
+WoL is not supported at this time. Chip and driver support WoL, but Synology device does not support WoL with USB. It may need to change something in UEFI/BIOS.
 
 ## for ARPL users
 
