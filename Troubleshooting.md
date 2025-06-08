@@ -77,6 +77,12 @@ In the balance of quality and cost, I personally recommend the following product
 
 ## Assign a different subnet when using multiple interfaces
 
+When multiple interfaces are configured with the same subnet, it's undefined which interface will actually be used, which can lead to performance/stability issues.
+While you can control their priorities with additional configuration, assigning a different subnet is the best way for easier setup. 
+
+If you wish to use the other interfaces for backup purposes, you should also assign a different subnet to the opposite machines.
+
+NOTE: This doesn't matter when you're using only built-in interfaces, since they have the same speed.
 
 # Performance issues
 
