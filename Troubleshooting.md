@@ -75,6 +75,9 @@ In the balance of quality and cost, I personally recommend the following product
 * [Cat6A Ethernet Patch Cable](https://amzn.to/3QrFGoW) by Monoprice 
 * [Cat6 Ethernet Patch Cable](https://store.ui.com/collections/unifi-accessories/products/unifi-ethernet-patch-cable-with-bendable-booted-rj45) by Ubiquiti Networks 
 
+## Assign a different subnet when using multiple interfaces
+
+
 # Performance issues
 
 ## Check the protocol version of the USB connection
