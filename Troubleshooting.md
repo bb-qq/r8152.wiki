@@ -29,7 +29,7 @@ Synology's USB ports are sensitive to noise, so you should not use these accesso
 
 ## Reverse the orientation of the Type-C connector.
 
-Some dongles have a USB Type-C port and are shipped with a Type-C to Type-A converter cable, but some of these cables may result in a USB 2.0 connection if the wrong side is used.
+Some dongles have a USB Type-C connector and are shipped with a Type-C to Type-A converter cable, but some of these cables may result in a USB 2.0 connection if the wrong side is used.
 
 ## Remove all other USB devices
 
