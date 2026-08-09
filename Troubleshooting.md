@@ -75,14 +75,29 @@ In the balance of quality and cost, I personally recommend the following product
 * [Cat6A Ethernet Patch Cable](https://amzn.to/3QrFGoW) by Monoprice 
 * [Cat6 Ethernet Patch Cable](https://store.ui.com/collections/unifi-accessories/products/unifi-ethernet-patch-cable-with-bendable-booted-rj45) by Ubiquiti Networks 
 
-## Assign a different subnet when using multiple interfaces
+## Assign a different subnet to each interface when using multiple interfaces
 
-When multiple interfaces are configured with the same subnet, it's undefined which interface will actually be used, which can lead to performance/stability issues.
-While you can control their priorities with additional configuration, assigning a different subnet is the best way for easier setup. 
+When two or more network interfaces are on the same subnet (e.g. both set to `192.168.1.0/24`), the OS cannot reliably decide which interface should actually be used to send or receive traffic. This ambiguity can cause:
 
-If you wish to use the other interfaces for backup purposes, you should also assign a different subnet to the opposite machines.
+- Traffic being routed through an unintended interface — for example, going out through a slower built-in 1GbE port instead of a faster 2.5G/5G USB adapter, resulting in unexpectedly poor performance.
+- Intermittent connectivity or instability, since the interface that "wins" can change depending on timing, ARP cache state, or driver load order.
 
-NOTE: This doesn't matter when you're using only built-in interfaces, since they have the same speed.
+**Solution:** Give each interface its own distinct subnet. For example:
+
+| Interface | Subnet |
+|---|---|
+| Built-in LAN (`eth0`) | `192.168.1.0/24` |
+| USB Ethernet adapter (`eth1`) | `192.168.2.0/24` |
+
+This makes routing unambiguous: traffic to `192.168.2.x` always goes through `eth1`, and traffic to `192.168.1.x` always goes through `eth0`.
+
+It is technically possible to control which interface is preferred using additional configuration (e.g. route metrics/priority), but separating subnets is simpler and more reliable, and is the recommended approach for most setups.
+
+### If you're using multiple interfaces for redundancy/backup
+
+If your goal is failover — keeping the connection alive even if one link goes down — apply the same rule to the devices on the *other end* of the connection as well (e.g. a backup server or router you connect to). Give them different subnets too, for the same reason described above.
+
+> **Note:** If all your interfaces are built-in (i.e. you're not using a USB adapter), this generally doesn't matter, since those interfaces already have the same speed — so even if the "wrong" one is chosen, there's no performance penalty.
 
 # Performance issues
 
